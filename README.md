@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:7c3aed&height=180&section=header&text=Mlarin&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:7c3aed&height=180&section=header&text=мотя&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-### Привет, я Mlarin 👋
+### Привет, я мотя 👋
 
 Я собираю продукты на стыке кода, интерфейсов и игровых данных.
 
@@ -19,7 +19,18 @@
 
 ## Мой стек
 
-`Rust`  `JavaScript`  `Node.js`  `HTML/CSS`  `Game State Integration`  `локальные AI-модели`
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,rust,js,nodejs,html,css,git,github,pycharm,vscode" />
+</p>
+
+Python · FastAPI · Flask · Rust · JavaScript · Node.js · HTML/CSS · Git · GitHub
+
+<p>
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=21D789" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+</p>
 
 ## Избранный проект
 
