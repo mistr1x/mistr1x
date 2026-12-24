@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:7c3aed&height=180&section=header&text=мотя&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:7c3aed&height=180&section=header&text=mistr1x&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
 ### Привет, я мотя 👋
 
